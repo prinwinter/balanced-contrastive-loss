@@ -1,6 +1,8 @@
-# Understanding Self-supervised Contrastive Learning through Supervised Objectives
+# Balanced Contrastive Loss
 
-This is an implementation of [our paper](https://openreview.net/forum?id=cmE97KX2XM) in TMLR.
+This repository contains the official implementation of the paper **Understanding Self-supervised Contrastive Learning through Supervised Objectives**.
+
+[[Paper]](https://openreview.net/forum?id=cmE97KX2XM) | [[arXiv]](https://arxiv.org/abs/2510.10572)
 
 <p align="center">
   <img src="overview.svg" alt="Overview of BCL" width="850">
