@@ -3,7 +3,7 @@
 This is an implementation of [our paper](https://openreview.net/forum?id=cmE97KX2XM) in TMLR.
 
 <p align="center">
-  <img src="assets/super2self.pdf" alt="Overview of BCL" width="850">
+  <img src="overview.pdf" alt="Overview of BCL" width="850">
 </p>
 
 ### Preparation
